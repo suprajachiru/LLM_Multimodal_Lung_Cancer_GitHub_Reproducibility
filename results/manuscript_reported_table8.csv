@@ -1,0 +1,2 @@
+Model,Accuracy_percent,Precision_percent,Recall_percent,F1_percent,AUC_percent,MAE,RMSE,R2
+Proposed framework,95.12,95.35,94.91,95.13,97.18,0.094,0.133,0.912
